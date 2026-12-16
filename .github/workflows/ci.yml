@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Comment law + PROJECT_MAP audit
-        run: python3 tools/build_project_map.py
+        run: python3 tools/build_project_map.py --project-dir godot --palette scripts/render/palette.gd
       - name: Set up Godot
         uses: chickensoft-games/setup-godot@v2
         with:
