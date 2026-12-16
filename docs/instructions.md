@@ -2,6 +2,8 @@
 
 **mode: build**
 
+class: game
+
 The universal law lives in `AGENTS.md` (the shared standards file this repo
 symlinks): boot order, comment law, the gate, the deploy ritual, secret
 law, memory duty, working agreements. This file adds witchgame's specifics.
