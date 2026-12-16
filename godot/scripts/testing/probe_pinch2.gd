@@ -1,9 +1,10 @@
 ## Pinch-leak probe #3 (temporary): loads the human's saved census (slot_0) -- the real
 ## leaking scene -- and ticks it, logging every change with the flow stamps that wrote it.
+## Produces: pinch-leak log lines to stdout. Consumes: the saved slot_0 census file.
 
 extends SceneTree
 
-const SLOT := "/home/corey/.var/app/io.github.MakovWait.Godots/data/godot/app_userdata/witchgame/editor/slot_0.bin"
+var SLOT := OS.get_environment("HOME") + "/.var/app/io.github.MakovWait.Godots/data/godot/app_userdata/witchgame/editor/slot_0.bin"
 const DIRS: Array[String] = ["NONE", "UP", "UP_R", "RIGHT", "DOWN_R", "DOWN", "DOWN_L", "LEFT", "UP_L"]
 const SPLIT_TILES: Array[Vector2i] = [Vector2i(4, 5), Vector2i(6, 6), Vector2i(8, 7)]
 const LEAK_SUBS: Array[Vector2i] = [Vector2i(8, 11), Vector2i(12, 13), Vector2i(16, 15)]   # the human's reported leak subtiles

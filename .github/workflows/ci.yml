@@ -1,0 +1,38 @@
+name: CI
+
+# witchgame's gate: the comment law (tools/build_project_map.py) + the
+# headless regression suite + a headless import.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  GODOT_VERSION: "4.7.2"
+
+jobs:
+  check:
+    name: check (comment law, regression suite, import)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Comment law + PROJECT_MAP audit
+        run: python3 tools/build_project_map.py
+      - name: Set up Godot
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ env.GODOT_VERSION }}
+      - name: Import resources (headless)
+        run: godot --headless --import --path godot
+      - name: Regression suite (headless)
+        run: godot --headless --path godot -s res://scripts/testing/run_all.gd
+
+  secrets:
+    uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
+
+  standards:
+    uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main

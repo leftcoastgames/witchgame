@@ -1,0 +1,20 @@
+# LICENSE.ASSETS — witchgame
+
+## Original assets by Corey Dunaway — CC BY-SA 4.0
+
+Every asset under `godot/assets/` not attributed to a third party below
+(the witch and staff sets, the gray/baked variants, placeholders) is
+original work, licensed under the Creative Commons Attribution-ShareAlike
+4.0 International license.
+Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+## Third-party assets
+
+None currently tracked. The Godot default `icon.svg` was replaced by
+original art; Godot Engine itself is MIT.
+
+## Engine & libraries
+
+| Dependency | License |
+|:---|:---|
+| Godot Engine | MIT |

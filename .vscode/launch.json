@@ -9,14 +9,14 @@
             "name": "witchgame: play project",
             "type": "godot",
             "request": "launch",
-            "project": "${workspaceFolder}",
+            "project": "${workspaceFolder}/godot",
             "scene": "main"
         },
         {
             "name": "witchgame: play current scene",
             "type": "godot",
             "request": "launch",
-            "project": "${workspaceFolder}",
+            "project": "${workspaceFolder}/godot",
             "scene": "current"
         }
     ]

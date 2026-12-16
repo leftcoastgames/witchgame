@@ -11,7 +11,7 @@
             "args": [
                 "--headless",
                 "--path",
-                "${workspaceFolder}",
+                "${workspaceFolder}/godot",
                 "-s",
                 "res://scripts/testing/run_all.gd"
             ],
@@ -37,7 +37,7 @@
                 "--editor",
                 "--quit",
                 "--path",
-                "${workspaceFolder}"
+                "${workspaceFolder}/godot"
             ],
             "presentation": {
                 "reveal": "always",
@@ -49,11 +49,11 @@
         },
         {
             "label": "witchgame: audit comments + rebuild project map",
-            "detail": "build_project_map.py: exit 0 = clean (writes docs/PROJECT_MAP.md); exit 1 = style violations (no map).",
+            "detail": "tools/build_project_map.py: exit 0 = clean (writes docs/PROJECT_MAP.md); exit 1 = style violations (no map).",
             "type": "shell",
             "command": "python3",
             "args": [
-                "build_project_map.py"
+                "tools/build_project_map.py"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
@@ -76,7 +76,7 @@
             "type": "shell",
             "command": "python3",
             "args": [
-                "build_project_map.py",
+                "tools/build_project_map.py",
                 "--force"
             ],
             "options": {
