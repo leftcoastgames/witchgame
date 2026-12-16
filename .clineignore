@@ -8,7 +8,7 @@
 .git/
 
 # Binary assets -- not meaningful as text context
-assets/
+godot/assets/
 *.png
 *.aseprite
 *.import

@@ -1,4 +1,10 @@
-# instructions.md — Agent Rules for the KON KON Repository
+# instructions.md — Agent Rules for witchgame
+
+**mode: build**
+
+The universal law lives in `AGENTS.md` (the shared standards file this repo
+symlinks): boot order, comment law, the gate, the deploy ritual, secret
+law, memory duty, working agreements. This file adds witchgame's specifics.
 
 **Witchgame is a human-directed project. The human owner leads and reviews; the AI agent (Cline, in VS Code) implements. These rules are non-negotiable guardrails. Read this file before doing anything.**
 
@@ -14,7 +20,7 @@ The game design documents are the canonical vision for the game, subject to upda
 
 The agent may read, create, edit, and delete files anywhere in the project as the task requires. Three standing cautions:
 
-- `docs/PROJECT_MAP.md` is **generated** by `build_project_map.py` — never hand-edit it; fix the docstrings in the `.gd` sources and re-run the audit.
+- `docs/PROJECT_MAP.md` is **generated** by `tools/build_project_map.py` — never hand-edit it; fix the docstrings in the `.gd` sources and re-run the audit.
 - **File edits go through the file-modification tool, never the command line.** No shell heredocs, `sed -i`, `python` write scripts, or redirection to patch files — read commands are fine, but any write to a project file uses the editor tool.
 - `.godot/` is engine cache — never touch it directly; rescan instead (§7).
 - `.aider*` files are retired artifacts of the pre-migration tool — never recreate or commit them.
@@ -42,7 +48,7 @@ Update the bank (`docs/`):
 
 ## 6. House comment style and the docstring linter
 
-Every `.gd` file in the project is audited by **`build_project_map.py`** (repo
+Every `.gd` file in the project is audited by **`tools/build_project_map.py`** (repo
 root) against a strict comment house style plus the palette law. On a clean pass it writes
 `docs/PROJECT_MAP.md`; on any violation it writes nothing and reports every
 issue. The audit governs every comment in `scripts/`, so every comment or
@@ -96,8 +102,8 @@ comment edit.**
 
 ### Running the audit
 
-    python3 build_project_map.py           # audit; writes docs/PROJECT_MAP.md on success
-    python3 build_project_map.py --force   # write the map even if issues remain
+    python3 tools/build_project_map.py           # audit; writes docs/PROJECT_MAP.md on success
+    python3 tools/build_project_map.py --force   # write the map even if issues remain
 
 Exit codes: `0` = clean (map written) · `1` = style violations (no map) ·
 `2` = no `.gd` files found. Run from the project root; it skips `.git`,
@@ -120,7 +126,7 @@ docstrings in the `.gd` sources and re-run the audit.
   new `class_name` or moving any scripts: reload the project in the open
   editor (Project → Reload Current Project), or headless:
 
-      Godot --headless --editor --quit --path .
+      Godot --headless --editor --quit --path godot
 
   The regression's compile gate fails loudly if this is skipped — but skip it
   and the editor is the thing that lies next.
@@ -129,7 +135,7 @@ docstrings in the `.gd` sources and re-run the audit.
   the binary is the Godots-version-manager path wired into `.vscode/tasks.json`
   and `.clinerules`; a full run takes ~5½ minutes):
 
-      Godot --headless --path . -s res://scripts/testing/run_all.gd
+      Godot --headless --path godot -s res://scripts/testing/run_all.gd
 
   Exit code 0 = every suite passes. The launcher is fail-closed: a global
   class that fails to parse (compile gate) or a suite that executes zero

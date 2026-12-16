@@ -27,8 +27,8 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-OUTPUT_FILE = ROOT / "docs" / "PROJECT_MAP.md"
+ROOT = Path(__file__).resolve().parent.parent / "godot"
+OUTPUT_FILE = ROOT.parent / "docs" / "PROJECT_MAP.md"
 SCAN_GLOB = "*.gd"
 
 # Skipped anywhere in the tree. Add e.g. "addons" to ignore third-party code.
