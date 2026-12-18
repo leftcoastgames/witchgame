@@ -9,10 +9,18 @@ Inactive lane: built and resting; the standards still hold.
 ## The gate
 
 ```sh
+./tools/check.sh                      # the whole gate: audit + import + regression
 python3 tools/build_project_map.py    # the comment law + docs/PROJECT_MAP.md
 # the regression suite (headless Godot; see docs/instructions.md for the binary path):
 Godot --headless --path godot -s res://scripts/testing/run_all.gd
 ```
+
+## Credits
+
+Witchgame is built by Corey Dunaway (corey@dunaway.io); asset
+attribution lives in [`LICENSE.ASSETS`](LICENSE.ASSETS). The fleet
+conventions live in the
+[standards repo](https://github.com/leftcoastgames/standards).
 
 ## Layout
 

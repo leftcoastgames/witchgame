@@ -10,6 +10,13 @@ law, memory duty, working agreements. This file adds witchgame's specifics.
 
 **Witchgame is a human-directed project. The human owner leads and reviews; the AI agent (Cline, in VS Code) implements. These rules are non-negotiable guardrails. Read this file before doing anything.**
 
+## The check verb
+
+`./tools/check.sh` — the comment-law audit, the headless import, and
+the headless regression suite (`scripts/testing/run_all.gd`; a full run
+takes ~5½ minutes). CI (`.github/workflows/ci.yml`) runs the same
+three steps.
+
 ## 0. Prime directive: human-directed development, AI implementation
 
 The human decides what gets built, reviews every change, and owns every commit. The agent writes the code, runs the commands, and manages the working tree between reviews. Every change stays reviewable: small diffs, one concern at a time. Nothing is committed and nothing is pushed without an explicit go from the human.
