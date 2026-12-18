@@ -1,6 +1,13 @@
 # Godot 4+ specific ignores
 .godot/
 .aider*
+__pycache__/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
 
 # Machine-specific editor settings (the Godot editor path is per-machine;
 # tasks.json / launch.json stay tracked -- they are portable via ${env:HOME})

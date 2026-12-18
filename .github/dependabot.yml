@@ -1,0 +1,7 @@
+# The update watcher: godot repo — workflows only (no pip/npm/cargo manifests).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
