@@ -18,3 +18,17 @@ original art; Godot Engine itself is MIT.
 | Dependency | License |
 |:---|:---|
 | Godot Engine | MIT |
+
+| Asset | Author | License | Source |
+|:---|:---|:---|:---|
+| godot/assets/gray/tiles.png | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/gray/witch/witch-Sheet-outlined.png | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/placeholders/staff/00-s.png .. 06-s.png (seven frames) | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/placeholders/witch/00.png .. 06.png (seven frames) | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/witch/witch-Sheet-outlined.png | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/witch/witch-Sheet.png | Corey Dunaway | CC-BY-SA-4.0 | self-made |
+| godot/assets/witch/witch.aseprite | Corey Dunaway | CC-BY-SA-4.0 | self-made (the Aseprite source) |
+
+`godot/assets/baked/` is generated from the bake pipeline
+(`tools/bake_tiles.py` et al.) and derives from the self-made sources
+above.
