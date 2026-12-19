@@ -4,6 +4,8 @@
 
 class: game
 
+gates: tests on, map on, comments on, a11y stub(#10), credits on
+
 The universal law lives in `AGENTS.md` (the shared standards file this repo
 symlinks): boot order, comment law, the gate, the deploy ritual, secret
 law, memory duty, working agreements. This file adds witchgame's specifics.
