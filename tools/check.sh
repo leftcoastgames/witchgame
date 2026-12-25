@@ -9,4 +9,5 @@ python3 tools/build_project_map.py --project-dir godot --palette scripts/render/
 python3 tools/asset_attribution_check.py --generated godot/assets/baked
 godot --headless --import --path godot
 godot --headless --path godot -s res://scripts/testing/run_all.gd
-echo "STUB: a11y — adopt the godot audit (#10)"
+python3 tools/godot_a11y_audit.py --project-dir godot
+echo "a11y: the godot audit over every interactive node"
