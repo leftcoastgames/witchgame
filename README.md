@@ -4,11 +4,13 @@ A witch-themed action game built with Godot 4.7 — pure-logic GDScript sim
 under a render layer, with a hand-audited comment law and a headless
 regression suite as the gate.
 
-Inactive lane: built and resting; the standards still hold.
+![The witch on the rooftops under the night sky](docs/assets/hero.png)
 
 [![Documentation Status](https://readthedocs.org/projects/witchgame/badge/?version=latest)](https://witchgame.readthedocs.io/en/latest/)
 
 Status: production · built and resting — the standards hold
+
+Inactive lane: built and resting; the standards still hold.
 
 ## The gate
 
