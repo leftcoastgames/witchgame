@@ -1,6 +1,6 @@
 # instructions.md — Agent Rules for witchgame
 
-class: production game
+class: in-development game
 
 gates: tests on, map on, comments on, a11y on, credits on
 
