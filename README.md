@@ -8,7 +8,7 @@ regression suite as the gate.
 
 [![Documentation Status](https://readthedocs.org/projects/witchgame/badge/?version=latest)](https://witchgame.readthedocs.io/en/latest/)
 
-Status: production · built and resting — the standards hold
+Status: in-development · built and resting — the standards hold
 
 Inactive lane: built and resting; the standards still hold.
 
