@@ -1,6 +1,6 @@
 # witchgame
 
-A witch-themed action game built with Godot 4.7: a pure-logic GDScript
+A witch-themed action game built with Godot 4.8: a pure-logic GDScript
 sim under a render layer, with a hand-audited comment law and a headless
 regression suite as the gate.
 
