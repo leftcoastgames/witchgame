@@ -28,11 +28,9 @@ Status: in-development · built and resting, the standards hold
 
 ## Credits
 
-Witchgame is built by Corey Dunaway (corey@dunaway.io); the assets are
-original work, and third-party attributions live in
-[`LICENSE.ASSETS`](LICENSE.ASSETS) when they exist. The fleet
-conventions live in the
-[standards repo](https://github.com/leftcoastgames/standards).
+Third-party assets keep their own license (documented in LICENSE.ASSETS).
+
+AI tooling: [GLM](https://z.ai) by z-ai: code and tooling assistance throughout.
 
 ## Licenses
 
